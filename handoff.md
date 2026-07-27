@@ -49,7 +49,7 @@ EP04 從零規劃完成，已產出三份交付物（都在 `EP04/`）：
 
 ## ✅ 已完成（2026-07-02 Padlet 模組引用註記）
 
-- **新增 EP04 `AGENTS.md`**：標明可引用外部 Padlet 模組：`G:\我的雲端硬碟\2026邀約\Padlet模組`。
+- **新增 EP04 `AGENTS.md`**：標明可引用外部 Padlet 模組：講師本機的 Padlet 模組庫（未公開）。
 - **新增 Padlet 模組 `AGENTS.md`**：標明模板使用順序、引用註記、Do / Don't、安全限制。
 - **更新 Padlet 模組索引**：`00_Padlet模組索引.md` 增加 Agent 引用註記。
 - **更新 README**：新增「Padlet 模組引用」段落，說明外部來源、用途與安全邊界。
@@ -76,7 +76,7 @@ EP04 從零規劃完成，已產出三份交付物（都在 `EP04/`）：
 ## ✅ 已完成（2026-07-05 直播 Padlet＋AGENT_SETUP 說明檔）
 
 - **新增 `AGENT_SETUP_外部工具連接指南.md`**：給任何 AI Agent 讀的連接說明檔（訪談→判路→執行→驗收，含四 Agent 設定入口、常見服務快查表、安全守則）。全新電腦用法：把 raw URL 丟給 Agent 即可。
-- **建立直播 Padlet**（依 `2026邀約/Padlet模組` 規格建板，引用模板：02_AI_Agent基本功＋08_建板規格表）：
+- **建立直播 Padlet**（依講師本機的 Padlet 模組庫規格建板，引用模板：02_AI_Agent基本功＋08_建板規格表）：
   - Padlet URL：https://padlet.com/mathruffian/ai-agent-ep04-emmdoz714pd8hh1
   - QR Code：https://assets.padletcdn.com/padlets/emmdoz714pd8hh1/qr_code.png
   - 建立時間：2026-07-05 ・ 建立者：Claude（padlet-mcp）
